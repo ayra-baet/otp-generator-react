@@ -4,6 +4,7 @@ body {
   display: flex;
   justify-content: center;
 }
+
 .container {
   max-width: 350px;
   background: #F8F9FD;
@@ -40,12 +41,17 @@ body {
   cursor: pointer;
 }
 
-.generate-otp-button:hover {
+.generate-otp-button:hover:not(:disabled) {
   transform: scale(1.03);
   box-shadow: rgba(133, 189, 215, 0.8784313725) 0px 23px 10px -20px;
 }
 
-.generate-otp-button:active {
+.generate-otp-button:active:not(:disabled) {
   transform: scale(0.95);
   box-shadow: rgba(133, 189, 215, 0.8784313725) 0px 15px 10px -10px;
+}
+
+.generate-otp-button:disabled {
+  background: rgb(170, 170, 170);
+  cursor: not-allowed;
 }
